@@ -1,0 +1,24 @@
+*{
+    justify-content: center;
+}
+.container{
+    Width: 300px;
+    Height: 400px;
+    
+}
+h2{
+    color: chocolate;
+}
+img{
+    border-radius: 50%;
+    Width: 150px
+}
+.box{
+    padding: 20px;
+    Margin: auto;
+    Border: 2px solid black;
+    box-shadow:brown ;
+    background-color: azure;
+    border-radius: 30%;
+    justify-content: center;
+}
