@@ -1,0 +1,32 @@
+.container{
+    width: 500px;
+    height: 600px;
+    background-color: white;
+    padding: 30px;
+    margin: 10px;
+    border: 3px solid grey;
+    display: flex;
+    flex-direction:column; 
+}
+.text img {
+    width: 10%;
+    height: 10%;
+}
+.logo img{
+    width: 100%;
+}
+h3{
+    font-weight: bold;
+}
+.text p4{
+    color: green;
+    font-weight: bold;
+}
+.text p1{
+    font-weight: lighter;
+    color: gray;
+}
+button{
+    width: 20%;
+    height: 20%;
+}

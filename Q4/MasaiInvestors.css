@@ -1,0 +1,23 @@
+
+.container{
+    display: flex;
+    background-color: whitesmoke;
+    flex-wrap: wrap;
+    gap:50px;
+    justify-content:center;
+    padding: 20px;
+}
+.logo{
+    width: 40%;
+    height: 40%;
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    width: 20%;
+    height: 70%;
+    border-radius: 15px;    
+    padding:10px;
+    border: 1px solid;
+    flex-direction: column;
+}
