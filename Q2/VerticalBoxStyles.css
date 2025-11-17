@@ -1,0 +1,40 @@
+.container{
+    background-color: lavender;
+    border-radius: 5%;
+    width: 30%;
+    height:70%;
+    justify-content: center;
+    padding-left: 5%;
+    padding-top: 1%;
+}
+h1{
+    color: blueviolet;
+    justify-content: center;
+    text-decoration: solid;
+    font-size: xx-large;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bolder;
+    padding-right: 30%;
+    font-style: italic;
+}
+.box{
+    background-color: whitesmoke;
+    color: grey;
+    border-radius: 10px;
+    box-sizing:border-box;
+    padding: 2%;
+    gap:1%;
+    margin: 2%;
+    width: 80%;
+    height: 25%;
+    justify-content: center;
+    text-align: center;
+    font-weight:bolder;
+}
+h2{
+    color: black;
+    font-weight:bolder;
+    justify-content: center;
+    text-align: center;
+}
